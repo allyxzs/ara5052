@@ -1,0 +1,10 @@
+name: ara5052
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Comics Lettering Chronicler — comics lettering chronicler with timeline, milestones, notes and retrospective (ARA 5052, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5052:
+    main: src/main.cr
